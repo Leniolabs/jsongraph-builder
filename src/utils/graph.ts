@@ -24,6 +24,7 @@ export function nodeToFlowNode(
     type: node.type,
     position,
     data: {
+      id: node.id,
       icon: node.icon,
       label: node.title,
     },
